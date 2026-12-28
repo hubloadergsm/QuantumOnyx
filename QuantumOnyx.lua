@@ -5,7 +5,7 @@ type Hooks = {
     OnRejected: (Text: string) -> (),
 }
 
-local Directory = "https://raw.githubusercontent.com/hubloadergsm/QuantumOnyxmain/Games"
+local Directory = "https://raw.githubusercontent.com/hubloadergsm/QuantumOnyx/main/Games"
 
 local Config = {
     Discord = "https://discord.gg/quantumonyx",
